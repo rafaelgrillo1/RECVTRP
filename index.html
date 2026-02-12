@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Formulário - Documento para Assinatura</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="container">
+      <img src="logo.JPG" alt="Logo" class="header-logo">
+    <header class="header">
+</header>
+
+    <form id="docForm" class="form">
+
+      <!-- ÁREA 1 -->
+      <section class="area card">
+        <div class="area-header">
+           <h1>Recadastramento de Vale Transporte. </h1>
+           <p class="subtitle">Preencha as informações para gerar o PDF.</p>
+        </div>
+
+        <div class="grid">
+          <div class="field">
+            <label for="nome">Nome <span class="req">*</span></label>
+            <input id="nome" name="nome" type="text" placeholder="Digite seu nome completo" required />
+          </div>
+
+          <div class="field">
+            <label for="idNumero">ID <span class="req">*</span></label>
+            <input id="idNumero" name="idNumero" type="text" inputmode="numeric" placeholder="Somente números" required />
+          </div>
+
+          <div class="field col-2">
+            <label for="endereco">Endereço <span class="req">*</span></label>
+            <input id="endereco" name="endereco" type="text" placeholder="Rua, número, complemento" required />
+          </div>
+
+          <div class="field">
+            <label for="bairro">Bairro <span class="req">*</span></label>
+            <input id="bairro" name="bairro" type="text" placeholder="Digite o bairro" required />
+          </div>
+
+          <div class="field">
+            <label for="cep">CEP <span class="req">*</span></label>
+            <input id="cep" name="cep" type="text" inputmode="numeric" placeholder="Somente números" required />
+          </div>
+
+          <div class="field">
+            <label for="municipio">Município <span class="req">*</span></label>
+            <input id="municipio" name="municipio" type="text" placeholder="Digite o município" required />
+          </div>
+
+          <div class="field">
+            <label for="dataNascimento">Data de nascimento</label>
+            <input id="dataNascimento" name="dataNascimento" type="date" />
+          </div>
+
+          <div class="field">
+            <label for="cpf">CPF <span class="req">*</span></label>
+            <input id="cpf" name="cpf" type="text" inputmode="numeric" placeholder="Somente números" required />
+          </div>
+
+          <div class="field">
+            <label for="celular">Celular</label>
+            <input id="celular" name="celular" type="text" inputmode="numeric" placeholder="Somente números" />
+          </div>
+
+          <div class="field">
+            <label for="setor">Setor</label>
+            <input id="setor" name="setor" type="text" placeholder="Ex.: RH, Financeiro, etc." />
+          </div>
+
+          <div class="field">
+            <label for="matricula">Matrícula <span class="req">*</span></label>
+            <input id="matricula" name="matricula" type="text" inputmode="numeric" placeholder="Somente números" required />
+          </div>
+        </div>
+      </section>
+
+      <!-- ÁREA 2 — RIOCARD -->
+      <section class="area card">
+        <div class="transport-wrap">
+          <table class="transport-table" aria-label="Tabela RioCard">
+            <thead>
+              <tr>
+                <th colspan="6" class="table-title">RIOCARD</th>
+              </tr>
+              <tr>
+                <th colspan="3" class="table-subtitle">Da residência para o trabalho</th>
+                <th colspan="3" class="table-subtitle">Do trabalho para residência</th>
+              </tr>
+              <tr>
+                <th class="col-check"></th>
+                <th class="col-transport">Transporte utilizado<br><span class="small">(marque com um x)</span></th>
+                <th class="col-line">Linha<br><span class="small">(somente ônibus)</span></th>
+                <th class="col-check"></th>
+                <th class="col-transport">Transporte utilizado<br><span class="small">(marque com um x)</span></th>
+                <th class="col-line">Linha<br><span class="small">(somente ônibus)</span></th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <!-- Trem -->
+              <tr>
+                <td class="center">
+                  <input type="checkbox" id="rc_ida_trem" />
+                </td>
+                <td>Trem</td>
+                <td class="center muted">----</td>
+
+                <td class="center">
+                  <input type="checkbox" id="rc_volta_trem" />
+                </td>
+                <td>Trem</td>
+                <td class="center muted">----</td>
+              </tr>
+
+              <!-- Metrô -->
+              <tr>
+                <td class="center">
+                  <input type="checkbox" id="rc_ida_metro" />
+                </td>
+                <td>Metrô</td>
+                <td class="center muted">----</td>
+
+                <td class="center">
+                  <input type="checkbox" id="rc_volta_metro" />
+                </td>
+                <td>Metrô</td>
+                <td class="center muted">----</td>
+              </tr>
+
+              <!-- Barcas -->
+              <tr>
+                <td class="center">
+                  <input type="checkbox" id="rc_ida_barcas" />
+                </td>
+                <td>Barcas</td>
+                <td class="center muted">----</td>
+
+                <td class="center">
+                  <input type="checkbox" id="rc_volta_barcas" />
+                </td>
+                <td>Barcas</td>
+                <td class="center muted">----</td>
+              </tr>
+
+              <!-- Barca Charitas -->
+              <tr>
+                <td class="center">
+                  <input type="checkbox" id="rc_ida_charitas" />
+                </td>
+                <td>Barca Charitas</td>
+                <td class="center muted">----</td>
+
+                <td class="center">
+                  <input type="checkbox" id="rc_volta_charitas" />
+                </td>
+                <td>Barca Charitas</td>
+                <td class="center muted">----</td>
+              </tr>
+
+              <!-- Ônibus de outros municípios -->
+              <tr>
+                <td class="center">
+                  <input type="checkbox" id="rc_ida_onibus_outros" />
+                </td>
+                <td>Ônibus de outros municípios</td>
+                <td class="center">
+                  <input type="text" id="rc_ida_onibus_outros_linha" class="line-input" placeholder="Linha" disabled />
+                </td>
+
+                <td class="center">
+                  <input type="checkbox" id="rc_volta_onibus_outros" />
+                </td>
+                <td>Ônibus de outros municípios</td>
+                <td class="center">
+                  <input type="text" id="rc_volta_onibus_outros_linha" class="line-input" placeholder="Linha" disabled />
+                </td>
+              </tr>
+
+              <!-- Linha de valores (coluna valor fixa à direita no print; aqui exibimos ao lado via rodapé) -->
+            </tbody>
+
+            <tfoot>
+              <tr>
+                <td colspan="3" class="fare-box">
+                  <div class="fare-title">Valor da Passagem (R$)</div>
+                  <div class="fare-list">
+                    <div><span>Trem</span><b>7,10</b></div>
+                    <div><span>Metrô</span><b>7,50</b></div>
+                    <div><span>Barcas</span><b>4,70</b></div>
+                    <div><span>Barca Charitas</span><b>7,70</b></div>
+                    <div class="fare-row">
+                        <span>Ônibus outros municípios</span>
+                        <input
+                            type="text"
+                            id="rc_ida_onibus_outros_valor"
+                            class="fare-input"
+                            inputmode="decimal"
+                            placeholder="Ex: 6,50"
+                            disabled
+                        />
+                    </div>
+                  </div>
+                </td>
+
+                <td colspan="3" class="fare-box">
+                  <div class="fare-title">Valor da Passagem (R$)</div>
+                  <div class="fare-list">
+                    <div><span>Trem</span><b>7,10</b></div>
+                    <div><span>Metrô</span><b>7,50</b></div>
+                    <div><span>Barcas</span><b>4,70</b></div>
+                    <div><span>Barca Charitas</span><b>7,70</b></div>
+                    <div class="fare-row">
+                        <span>Ônibus outros municípios</span>
+                        <input
+                            type="text"
+                            id="rc_volta_onibus_outros_valor"
+                            class="fare-input"
+                            inputmode="decimal"
+                            placeholder="Ex: 6,50"
+                            disabled
+                        />
+                    </div>
+                  </div>
+                </td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </section>
+
+      <!-- ÁREA 3 — JAÉ -->
+      <section class="area card">
+        <div class="transport-wrap">
+          <table class="transport-table" aria-label="Tabela JAÉ">
+            <thead>
+              <tr>
+                <th colspan="6" class="table-title">JAÉ</th>
+              </tr>
+              <tr>
+                <th colspan="3" class="table-subtitle">Da residência para o trabalho</th>
+                <th colspan="3" class="table-subtitle">Do trabalho para residência</th>
+              </tr>
+              <tr>
+                <th class="col-check"></th>
+                <th class="col-transport">Transporte utilizado<br><span class="small">(marque com check)</span></th>
+                <th class="col-line">Linha<br><span class="small">(somente ônibus)</span></th>
+                <th class="col-check"></th>
+                <th class="col-transport">Transporte utilizado<br><span class="small">(marque com check)</span></th>
+                <th class="col-line">Linha<br><span class="small">(somente ônibus)</span></th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td class="center">
+                  <input type="checkbox" id="jae_ida_modal" />
+                </td>
+                <td>Modal Municipal do Rio de Janeiro</td>
+                <td class="center muted">----</td>
+
+                <td class="center">
+                  <input type="checkbox" id="jae_volta_modal" />
+                </td>
+                <td>Modal Municipal do Rio de Janeiro</td>
+                <td class="center muted">----</td>
+              </tr>
+
+              <tr>
+                <td class="center">
+                  <input type="checkbox" id="jae_ida_brt" />
+                </td>
+                <td>BRT</td>
+                <td class="center muted">----</td>
+
+                <td class="center">
+                  <input type="checkbox" id="jae_volta_brt" />
+                </td>
+                <td>BRT</td>
+                <td class="center muted">----</td>
+              </tr>
+
+              <tr>
+                <td class="center">
+                  <input type="checkbox" id="jae_ida_vlt" />
+                </td>
+                <td>VLT</td>
+                <td class="center muted">----</td>
+
+                <td class="center">
+                  <input type="checkbox" id="jae_volta_vlt" />
+                </td>
+                <td>VLT</td>
+                <td class="center muted">----</td>
+              </tr>
+            </tbody>
+
+            <tfoot>
+              <tr>
+                <td colspan="3" class="fare-box">
+                  <div class="fare-title">Valor da Passagem (R$)</div>
+                  <div class="fare-list">
+                    <div><span>Modal Municipal RJ</span><b>5,00</b></div>
+                    <div><span>BRT</span><b>5,00</b></div>
+                    <div><span>VLT</span><b>5,00</b></div>
+                  </div>
+                </td>
+
+                <td colspan="3" class="fare-box">
+                  <div class="fare-title">Valor da Passagem (R$)</div>
+                  <div class="fare-list">
+                    <div><span>Modal Municipal RJ</span><b>5,00</b></div>
+                    <div><span>BRT</span><b>5,00</b></div>
+                    <div><span>VLT</span><b>5,00</b></div>
+                  </div>
+                </td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </section>
+
+      <!-- AÇÕES -->
+      <section class="card">
+        <button type="submit" id="btnGerar" class="btn primary">Gerar PDF</button>
+        <div id="msg" class="msg" aria-live="polite"></div>
+      </section>
+
+      <!-- RESULTADO -->
+      <section id="resultado" class="card hidden">
+        <h2>Documento criado</h2>
+        <p><b>ID do documento:</b> <span id="docIdText">-</span></p>
+
+        <div class="actions">
+          <a id="pdfLink" class="btn" href="#" target="_blank" rel="noreferrer">
+            Ver / baixar PDF
+          </a>
+        </div>
+      </section>
+
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

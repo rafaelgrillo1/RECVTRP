@@ -1,0 +1,4 @@
+rodar o servidor back: python -m uvicorn main:app --reload --port 8000
+rodar serve front : python -m http.server 5501
+
+http://127.0.0.1:5501/
